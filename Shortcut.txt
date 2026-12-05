@@ -1,0 +1,2 @@
+Comment  ==> Ctrl+ K+ C 
+Beautify ==> Shift+Alt + F 
