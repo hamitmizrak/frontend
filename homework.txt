@@ -1,0 +1,18 @@
+HTML5 
+------------------------------
+- Http ile https arasındaki farklar nelerdir ?
+- SPA(Single Page Application) nedir ?
+- ASCII  nedir ?
+- Unicode nedir ? 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+
