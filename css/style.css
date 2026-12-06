@@ -1,0 +1,51 @@
+/* p{
+  color:blue;
+} */
+
+#parag1 {
+  color: orange;
+  color: #012;
+  color: #f01122;
+  color: rgb(65, 20, 228);
+  color: rgba(65, 20, 228, 0.5);
+  color: rgba(255, 255, 255, 0.9);
+
+  background-color: #012;
+  text-align: justify;
+
+  text-decoration: line-through;
+  text-decoration: underline;
+
+  text-transform: uppercase;
+  text-transform: lowercase;
+  text-transform: capitalize;
+
+  padding-top: 20px;
+  padding-right: 15px;
+  padding-bottom: 20px;
+  padding-left: 15px;
+
+  padding: 20px 15px 20px 15px;
+  padding: 20px 15px;
+
+  margin: 40px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  text-shadow: 0.8px -0.84px rgba(225, 10, 10, 0.4);
+}
+
+#parag1:hover {
+  color: #012;
+  background-color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+}
+
+div {
+  background-color: blue;
+  color:white;
+  width: 100px;
+  height: 50px;
+  box-sizing: border-box;
+  display:inline-block;
+  margin-right: 10px;
+}
