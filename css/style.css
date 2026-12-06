@@ -135,4 +135,9 @@ input:hover {
 
 #tsurname:hover{
   display: inline-block;
+  z-index: 900;
+}
+
+.pictures_data{
+  
 }
