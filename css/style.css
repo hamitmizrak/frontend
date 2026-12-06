@@ -139,5 +139,7 @@ input:hover {
 }
 
 .pictures_data{
-  
+  width: 90%;
+  height: auto;
+  float: left;
 }
