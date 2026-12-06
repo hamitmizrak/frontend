@@ -50,19 +50,25 @@ div {
   padding:18px;
   padding-left:30px;
   box-sizing: border-box;
-  border:2px solid yellow;
-  box-shadow: 1px 2px 5px 10px rgba(0,0,0,0.8);
+  box-shadow: 1px 5px 10px 1px rgba(0,0,0,0.8);
+    border:2px solid yellow;
+
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-radius:10px;
 }
 
 .kutu1{
-background-color: #f01122;
+background: linear-gradient(90deg, #f01122, #012);
 }
 .kutu2{
-  
+ background: #233fbc; 
 }
 .kutu3{
-  
+  background: #568d13;
 }
 .kutu4{
-  
+  background: #0c0a0a;
 }
