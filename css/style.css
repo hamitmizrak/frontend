@@ -51,5 +51,18 @@ div {
   padding-left:30px;
   box-sizing: border-box;
   border:2px solid yellow;
+  box-shadow: 1px 2px 5px 10px rgba(0,0,0,0.8);
 }
 
+.kutu1{
+background-color: #f01122;
+}
+.kutu2{
+  
+}
+.kutu3{
+  
+}
+.kutu4{
+  
+}
