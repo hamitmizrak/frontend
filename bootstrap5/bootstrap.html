@@ -192,9 +192,198 @@
       </div>
     </div>
 
+    <!-- Carousel -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../images/database.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="../images/database.png" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="../images/frontend.png" class="d-block w-100" alt="..." />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- Dropdown -->
+    <!-- Example single danger button -->
+    <div class="btn-group mt-5">
+      <button
+        type="button"
+        class="btn btn-danger dropdown-toggle"
+        data-bs-toggle="dropdown"
+        aria-expanded="false"
+      >
+        Danger
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Action</a></li>
+        <li><a class="dropdown-item" href="#">Another action</a></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Separated link</a></li>
+      </ul>
+    </div>
+
+    <ul class="list-group mt-5">
+      <li class="list-group-item active" aria-current="true">An active item</li>
+      <li class="list-group-item">A second item</li>
+      <li class="list-group-item">A third item</li>
+      <li class="list-group-item">A fourth item</li>
+      <li class="list-group-item">And a fifth one</li>
+    </ul>
+
+    <!-- Modal -->
+    <!-- Button trigger modal -->
+    <button
+      type="button"
+      class="btn btn-primary mt-5"
+      data-bs-toggle="modal"
+      data-bs-target="#staticBackdrop"
+    >
+      Launch static backdrop modal
+    </button>
+
+    <!-- Modal -->
+    <div
+      class="modal fade"
+      id="staticBackdrop"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+      aria-labelledby="staticBackdropLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="staticBackdropLabel">Kvkk Şartı</h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">Merhabalar Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis voluptas ad repellat temporibus ea ex non reiciendis tempore sunt distinctio, culpa asperiores, iure quam suscipit necessitatibus quisquam voluptatum dolorum. Deserunt.
+          Libero itaque modi dolorem qui aperiam assumenda dolores necessitatibus maiores aspernatur quam. Laudantium necessitatibus, quis cum tenetur magni possimus mollitia unde modi placeat odit, quam, dolores quasi labore quos voluptate!
+          Assumenda, impedit dolorum. Maxime aut perferendis voluptas ducimus! Vero adipisci dicta perferendis eaque reprehenderit incidunt dignissimos laboriosam doloremque ad voluptates neque tempore architecto consequuntur accusantium, minima similique eligendi maiores sed?
+          Aperiam quisquam reprehenderit temporibus sint cumque porro ad ullam. Saepe reiciendis facilis maxime numquam fuga nihil ea voluptatem quo dicta unde ullam, inventore, quos sapiente enim molestias, tenetur impedit corporis!
+          Doloremque tenetur quae commodi expedita ab accusantium voluptatibus. Magnam nisi, animi dolor non suscipit unde. Repudiandae, deleniti? Obcaecati, maxime delectus fugiat fugit tenetur nam, nihil facere sapiente pariatur magni ullam.</div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Understood</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <br />
-    <br />
-    <br />
+<!-- toast -->
+ <p class="mt-5">Toast</p>
+ <div class="toast-container position-static">
+  <div class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <img src="..." class="rounded me-2" alt="...">
+      <strong class="me-auto">Bootstrap</strong>
+      <small class="text-body-secondary">just now</small>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body">
+      See? Just like this.
+    </div>
+  </div>
+
+  <div class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <img src="..." class="rounded me-2" alt="...">
+      <strong class="me-auto">Bootstrap</strong>
+      <small class="text-body-secondary">2 seconds ago</small>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body">
+      Heads up, toasts will stack automatically
+    </div>
+  </div>
+</div>
+
+
+<p><a class="link-opacity-10" href="#">Link opacity 10</a></p>
+<p><a class="link-opacity-25" href="#">Link opacity 25</a></p>
+<p><a class="link-opacity-50" href="#">Link opacity 50</a></p>
+<p><a class="link-opacity-75" href="#">Link opacity 75</a></p>
+<p><a class="link-opacity-100" href="#">Link opacity 100</a></p>
+
+<hr />
+<div class="opacity-100">opacity-1</div>
+<div class="opacity-75">opacity-1</div>
+<div class="opacity-50">opacity-1</div>
+<div class="opacity-25">opacity-1</div>
+<div class="opacity-0">opacity-1</div>
+
+<hr />
+
+<div class="overflow-auto">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos totam delectus placeat esse vero commodi, libero dignissimos ipsum unde, odit dolorem numquam suscipit qui officia illum, perspiciatis inventore doloribus illo?
+Optio explicabo dolorum, vitae exercitationem vel voluptates consequatur tempora inventore fugit nobis repudiandae. Eius, laborum officia sapiente animi, officiis similique sed quo, porro molestiae vitae maxime cupiditate commodi. Modi, in. Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus fugiat accusantium nobis non ducimus ullam, voluptatibus tenetur fugit ab deserunt autem eligendi repellat nisi culpa nostrum aliquam explicabo sit dignissimos?
+Commodi similique temporibus itaque ab accusamus architecto corporis quibusdam eum perferendis impedit cum molestias neque, excepturi, nisi tempora consectetur consequatur ad officiis aut suscipit! Nesciunt ipsa explicabo deserunt nemo sequi.
+Perspiciatis cupiditate perferendis illo culpa! Earum ducimus similique consequatur qui pariatur consectetur provident, quis dolor ratione. Sequi cupiditate nemo consequuntur, officiis impedit laborum doloremque in alias minima. Quam, sed dolorem!
+Ab unde at eum! Voluptas odit labore officiis doloribus sed quaerat eveniet blanditiis corporis fugiat totam nostrum exercitationem minus ea alias facilis explicabo, impedit tempora at neque dolorem eligendi tempore!
+Necessitatibus vel blanditiis aperiam ratione doloribus labore impedit maiores incidunt excepturi cupiditate ullam cumque voluptatibus facere voluptatum consequatur amet, illum natus molestias veniam! Atque officia odit tempore sint ipsum nihil!</div>
+
+<!-- <div class="overflow-hidden">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos totam delectus placeat esse vero commodi, libero dignissimos ipsum unde, odit dolorem numquam suscipit qui officia illum, perspiciatis inventore doloribus illo?
+Optio explicabo dolorum, vitae exercitationem vel voluptates consequatur tempora inventore fugit nobis repudiandae. Eius, laborum officia sapiente animi, officiis similique sed quo, porro molestiae vitae maxime cupiditate commodi. Modi, in.</div>
+
+<div class="overflow-visible">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos totam delectus placeat esse vero commodi, libero dignissimos ipsum unde, odit dolorem numquam suscipit qui officia illum, perspiciatis inventore doloribus illo?
+Optio explicabo dolorum, vitae exercitationem vel voluptates consequatur tempora inventore fugit nobis repudiandae. Eius, laborum officia sapiente animi, officiis similique sed quo, porro molestiae vitae maxime cupiditate commodi. Modi, in.</div>
+
+<div class="overflow-scroll">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos totam delectus placeat esse vero commodi, libero dignissimos ipsum unde, odit dolorem numquam suscipit qui officia illum, perspiciatis inventore doloribus illo?
+Optio explicabo dolorum, vitae exercitationem vel voluptates consequatur tempora inventore fugit nobis repudiandae. Eius, laborum officia sapiente animi, officiis similique sed quo, porro molestiae vitae maxime cupiditate commodi. Modi, in.</div> -->
+
+
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-archive-fill" viewBox="0 0 16 16">
+  <path d="M12.643 15C13.979 15 15 13.845 15 12.5V5H1v7.5C1 13.845 2.021 15 3.357 15zM5.5 7h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1 0-1M.8 1a.8.8 0 0 0-.8.8V3a.8.8 0 0 0 .8.8h14.4A.8.8 0 0 0 16 3V1.8a.8.8 0 0 0-.8-.8z"/>
+</svg>
     <br />
     <br />
     <br />
