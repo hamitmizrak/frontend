@@ -27,8 +27,11 @@ Bootstrap5
 - 
 - 
 - 
-- 
-- 
-- 
-- 
+
+JavaScript 
+------------------------------
+- Interpreter & Compiler  Arasındaki farklar ? 
+- JS Compiler mi ? Interpreter mi ? 
+- Ecmascript nedir ? 
+- ES5 ve ES6 özelliklerini öğreniyoruz deftere yazıyoruz.
 
