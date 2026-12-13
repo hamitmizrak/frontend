@@ -54,6 +54,7 @@
 // console.log(`Kelime: ${string}`);
 
 ///////////////////////////////////////////////
+// Logical Operator
 // &&  VE
 // ||  VEYA
 //  !  DEĞİL
@@ -273,4 +274,4 @@ console.log(result2);
 // Diziler
 
 ///////////////////////////////////////////////
-// OBJECT FUNCTION
+// Object
