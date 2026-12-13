@@ -67,22 +67,150 @@
 ///////////////////////////////////////////////
 // FUNCTION
 // 1-) Returnsuz , Parametresiz Function
-function topla() {
+function topla1() {
+  console.log('Returnsuz , Parametresiz Function');
   let data1 = 20;
   let data2 = 5;
   console.log(data1 + data2);
 }
-topla();
+// topla1();
 
 // 2-) Returnsuz , Parametreli Function
+function topla2(data1, data2) {
+  console.log('Returnsuz , Parametreli Function');
+  console.log(data1 + data2);
+}
+// topla2(20, 5);
+
 // 3-) Returnlu , Parametresiz Function
-// 4-) Returnlu , ParametreliFunction
+function topla3() {
+  console.log('Returnlu , Parametresiz Function');
+  let data1 = 20;
+  let data2 = 5;
+  return data1 + data2;
+}
+// const data3 = topla3();
+// console.log(data3);
+
+// 4-) Returnlu , Parametreli Function
+function topla4(data1, data2) {
+  console.log('Returnlu , Parametreli Function');
+  return data1 + data2;
+}
+// const data4 = topla4(20, 5);
+// console.log(data4);
 
 ///////////////////////////////////////////////
+///////////////////////////////////////////////
+// Normal Function
+function topla5() {
+  console.log('Normal Function');
+  let data1 = 20;
+  let data2 = 5;
+  console.log(data1 + data2);
+}
+// topla5();
+
+// ANONYMOUS FUNCTION
+const topla6 = function () {
+  console.log('Anonymous Function');
+  let data1 = 20;
+  let data2 = 5;
+  console.log(data1 + data2);
+};
+// topla6();
+
 // ARROW FUNCTION
+const topla7 = () => {
+  console.log('Arrow Function');
+  let data1 = 20;
+  let data2 = 5;
+  console.log(data1 + data2);
+};
+// topla7();
+
+///////////////////////////////////////////////
+// ES5(2016)
+// var number1 = 5;
+// let number2 = 15;
+// number2 = 45;
+// const number3 = 25;
+// number3 = 65;
 
 ///////////////////////////////////////////////
 // CONDITION (Karar)
+const conditionData1 = () => {
+  const number = 5;
+  if (number > 0) {
+    console.log(number + ' sayısı Pozitif');
+  } else {
+    console.log(`${number} sayısı Negatif`);
+  }
+};
+// conditionData1();
+
+// Ternary
+const conditionData2 = () => {
+  const number = 5;
+  const result = number > 0 ? ' sayısı Pozitif' : 'sayısı Negatif';
+  console.log(result);
+};
+// conditionData2();
+
+const conditionData3 = () => {
+  const number = 5;
+  if (number == 0) {
+    console.log(number + ' sayısı ');
+  } else if (number == 1) {
+    console.log(number + ' sayısı ');
+  } else if (number == 2) {
+    console.log(number + ' sayısı ');
+  } else if (number == 3) {
+    console.log(number + ' sayısı ');
+  } else if (number == 4) {
+    console.log(number + ' sayısı ');
+  } else if (number == 5) {
+    console.log(number + ' sayısı ');
+  } else {
+    console.log(`${number} sayısı 0<=SAYI<=5 dışındadır`);
+  }
+};
+// conditionData3();
+
+// Switch-Case
+const conditionData4 = () => {
+  const number = 5;
+  switch (number) {
+    case 0:
+      console.log(number + ' sayısı ');
+      break;
+
+    case 2:
+      console.log(number + ' sayısı ');
+      break;
+
+    case 1:
+      console.log(number + ' sayısı ');
+      break;
+
+    case 3:
+      console.log(number + ' sayısı ');
+      break;
+
+    case 4:
+      console.log(number + ' sayısı ');
+      break;
+
+    case 5:
+      console.log(number + ' sayısı ');
+      break;
+
+    default:
+      console.log(`${number} sayısı 0<=SAYI<=5 dışındadır Switch-Case`);
+      break;
+  }
+};
+conditionData4();
 
 ///////////////////////////////////////////////
 // LOOP (Dögüler)
