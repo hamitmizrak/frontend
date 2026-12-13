@@ -64,6 +64,12 @@
 // console.log(data3 + 1);
 // console.log(data3++);
 // console.log(++data3);
+
+///////////////////////////////////////////////
+// typeof: Türü nedir ?
+// console.log(typeof 44);
+// console.log(typeof 44.23);
+// console.log(typeof 'Sivas');
 ///////////////////////////////////////////////
 // FUNCTION
 // 1-) Returnsuz , Parametresiz Function
@@ -225,7 +231,7 @@ const conditionData4 = () => {
 const normData = () => {
   console.log('Normal Toplam: ' + (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9));
 };
-normData();
+// normData();
 
 // For
 const loopForData = () => {
@@ -237,7 +243,7 @@ const loopForData = () => {
   console.log(`For Toplam: ${number}`);
 };
 
-loopForData();
+// loopForData();
 
 // While
 const loopWhileData = () => {
@@ -252,7 +258,19 @@ const loopWhileData = () => {
   console.log(`While Toplam: ${number}`);
 };
 
-loopWhileData();
+// loopWhileData();
+
+///////////////////////////////////////////////
+// Recursive (Tekrarlayan)
+const factoriyel = (number) => {
+  if (number <= 1) return 1;
+  return number * factoriyel(number - 1);
+};
+const result2 = factoriyel(6);
+console.log(result2);
+
+///////////////////////////////////////////////
+// Diziler
 
 ///////////////////////////////////////////////
 // OBJECT FUNCTION
