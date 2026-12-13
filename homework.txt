@@ -34,4 +34,5 @@ JavaScript
 - JS Compiler mi ? Interpreter mi ? 
 - Ecmascript nedir ? 
 - ES5 ve ES6 özelliklerini öğreniyoruz deftere yazıyoruz.
+- For ile While döngüsü arasındaki farklar nedir ? 
 

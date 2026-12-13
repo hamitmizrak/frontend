@@ -210,10 +210,49 @@ const conditionData4 = () => {
       break;
   }
 };
-conditionData4();
+// conditionData4();
 
 ///////////////////////////////////////////////
-// LOOP (Dögüler)
+// 1 artır
+// i++
+// i=i+1
+// i+=1
+
+///////////////////////////////////////////////
+// LOOP (Döngüler)
+
+// NORMAL
+const normData = () => {
+  console.log('Normal Toplam: ' + (1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9));
+};
+normData();
+
+// For
+const loopForData = () => {
+  let number = 0;
+  for (let i = 1; i <= 9; i++) {
+    //console.log(i + ' ');
+    number = number + i;
+  }
+  console.log(`For Toplam: ${number}`);
+};
+
+loopForData();
+
+// While
+const loopWhileData = () => {
+  let number = 0;
+
+  let i = 1;
+  while (i <= 9) {
+    //console.log(i + ' ');
+    number = number + i;
+    i++;
+  }
+  console.log(`While Toplam: ${number}`);
+};
+
+loopWhileData();
 
 ///////////////////////////////////////////////
 // OBJECT FUNCTION
