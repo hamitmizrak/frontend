@@ -273,7 +273,21 @@ const factoriyel = (number) => {
 ///////////////////////////////////////////////
 // string
 let cityData = () => {
-  // 
+  // Kelime
+  let vocabulary = ' javascript ÖĞReniyORUm javascript ';
+  console.log(vocabulary);
+  console.log(vocabulary.length);
+  console.log(vocabulary.length - 1);
+  console.log(vocabulary.toLowerCase());
+  console.log(vocabulary.toUpperCase());
+  console.log(vocabulary.trim().toUpperCase());
+  console.log(vocabulary.concat('java'));
+  console.log(vocabulary.indexOf('javascript'));
+  console.log(vocabulary.lastIndexOf('javascript'));
+
+  let newVocabulary = vocabulary.trim();
+  console.log(newVocabulary.indexOf('javascript'));
+  console.log(newVocabulary.lastIndexOf('javascript'));
 };
 cityData();
 ///////////////////////////////////////////////
@@ -300,7 +314,7 @@ let hal = () => {
   console.log(meyveler[8 - 1]);
   console.log(meyveler[meyveler.length - 1]);
 };
-hal();
+//hal();
 
 ///////////////////////////////////////////////
 // Object
