@@ -267,11 +267,40 @@ const factoriyel = (number) => {
   if (number <= 1) return 1;
   return number * factoriyel(number - 1);
 };
-const result2 = factoriyel(6);
-console.log(result2);
+// const result2 = factoriyel(6);
+// console.log(result2);
 
 ///////////////////////////////////////////////
+// string
+let cityData = () => {
+  // 
+};
+cityData();
+///////////////////////////////////////////////
 // Diziler
+
+let hal = () => {
+  const meyveler = ['Elma', 'Armut', 'Üzüm', 'İncir', 'Portakal'];
+  console.log(meyveler);
+  console.log(meyveler[0]);
+  console.log(meyveler[4]);
+  console.log(meyveler[5]); //undefined
+
+  // Ekle
+  meyveler[5] = 'Kavun';
+  console.log(meyveler[5]); //
+
+  // push
+  meyveler.push('Karpuz');
+  console.log(meyveler[6]);
+  console.log('Eleman sayısı: ' + meyveler.length);
+  console.log(meyveler[7 - 1]);
+
+  meyveler.push('Çilek');
+  console.log(meyveler[8 - 1]);
+  console.log(meyveler[meyveler.length - 1]);
+};
+hal();
 
 ///////////////////////////////////////////////
 // Object
