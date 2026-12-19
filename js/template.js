@@ -340,7 +340,54 @@ let technology = () => {
     console.log(frontend[i]);
   }
 };
-technology();
+//technology();
+
+///////////////////////////////////////////////
+const mathFunction = () => {
+  console.log(Math.abs(-100));
+  console.log(Math.pow(2, 5));
+  console.log(Math.sqrt(36.25));
+  console.log(Math.min(325, -600));
+  console.log(Math.max(325, -600));
+  console.log(Math.PI);
+  console.log(Math.E);
+  console.log(Math.floor(2.9));
+  console.log(Math.ceil(2.001));
+  console.log(Math.round(8.4));
+  console.log(Math.round(8.5));
+  console.log(Math.round(8.6));
+};
+// mathFunction();
 
 ///////////////////////////////////////////////
 // Object
+let objectdata = () => {
+  let person = {
+    name: 'Hamit',
+    surname: 'Mızrak',
+    number: 4444,
+    tecno: ['Html5', 'Css3', 'Js', 'Bootstrap5'],
+    student: {
+      school_number: 14.53,
+      min: Math.min(1, 2, 500, -1000),
+      max: Math.max(1, 2, 500, -1000),
+      abs: Math.abs(-100),
+      sqrt: Math.sqrt(25),
+      pow: Math.pow(2, 5),
+    },
+  }; // end person
+  console.log(person);
+  // console.log(person.name.toUpperCase());
+
+  let array = [person.name, person.surname];
+  // console.log(array[0]);
+  // console.log(array[1]);
+
+  let temp = person.tecno[0];
+  console.log('First Array (Index),  In Object: ' + temp);
+
+  let data = person.student.school_number;
+  console.log(data);
+}; // end objectdata
+
+objectdata();
