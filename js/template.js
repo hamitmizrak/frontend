@@ -285,9 +285,15 @@ let cityData = () => {
   console.log(vocabulary.indexOf('javascript'));
   console.log(vocabulary.lastIndexOf('javascript'));
 
+  //javascript ÖĞReniyORUm javascript
   let newVocabulary = vocabulary.trim();
   console.log(newVocabulary.indexOf('javascript'));
   console.log(newVocabulary.lastIndexOf('javascript'));
+  console.log(newVocabulary.charAt(0)); // ilk karakter
+  console.log(newVocabulary.charAt(newVocabulary.length - 1)); // son karakter
+  console.log(newVocabulary.startsWith('javascript')); //ile mi başlıyor
+  console.log(newVocabulary.endsWith('javascript')); //ile mi bitiyor
+  console.log(newVocabulary.replace('javascript', 'C#')); // değiştir
 };
 cityData();
 ///////////////////////////////////////////////
