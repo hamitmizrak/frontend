@@ -293,9 +293,10 @@ let cityData = () => {
   console.log(newVocabulary.charAt(newVocabulary.length - 1)); // son karakter
   console.log(newVocabulary.startsWith('javascript')); //ile mi başlıyor
   console.log(newVocabulary.endsWith('javascript')); //ile mi bitiyor
-  console.log(newVocabulary.replace('javascript', 'C#')); // değiştir
+  console.log(newVocabulary.substring(2)); // istedeiğim yeri ver
+  console.log(newVocabulary.substring(2, 5)); // istedeiğim yeri ver ==>  2<=DATA<=5-1
 };
-cityData();
+//cityData();
 ///////////////////////////////////////////////
 // Diziler
 
@@ -319,8 +320,27 @@ let hal = () => {
   meyveler.push('Çilek');
   console.log(meyveler[8 - 1]);
   console.log(meyveler[meyveler.length - 1]);
+  console.log(meyveler[0].substring(1, 4)); // 1<=DATA<=4-1
+  console.log(meyveler[0].toString().substring(1, 4)); // 1<=DATA<=4-1
 };
 //hal();
+
+let technology = () => {
+  const backend = 'java,nodejs,spring,python,C#';
+  console.log(backend);
+  // let data = backend.split(' '); //hata
+  let data = backend.split(',');
+  console.log(data[0]);
+  console.log(data[1]);
+
+  console.log('==================================');
+
+  const frontend = ['Html5', 'Css3', 'Bootstrap5', 'Nodejs', 'React'];
+  for (let i = 0; i < frontend.length; i++) {
+    console.log(frontend[i]);
+  }
+};
+technology();
 
 ///////////////////////////////////////////////
 // Object
