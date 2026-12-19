@@ -388,6 +388,7 @@ let objectdata = () => {
 
   let data = person.student.school_number;
   console.log(data);
+  
 }; // end objectdata
 
 objectdata();
